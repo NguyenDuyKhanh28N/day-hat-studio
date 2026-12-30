@@ -1,0 +1,8 @@
+{
+  "name": "Remix NhạcSư Studio_v1.1",
+  "description": "Trình phát âm thanh và video thông minh cho giáo viên âm nhạc với tính năng dịch giọng Transpose và thay đổi tốc độ Tempo tức thời.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
